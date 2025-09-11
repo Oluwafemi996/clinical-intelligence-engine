@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "built_at": "2025-09-07T03:32:18.650515Z",
+    "n_samples": 87546,
+    "class_balance": {
+      "negatives": 43773,
+      "positives": 43773
+    }
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.9841249519907822,
+      "recall": 0.8780125642490005,
+      "f1-score": 0.9280453941808523,
+      "support": 8755.0
+    },
+    "1": {
+      "precision": 0.8898855552118775,
+      "recall": 0.9858366647629926,
+      "f1-score": 0.9354069578411185,
+      "support": 8755.0
+    },
+    "accuracy": 0.9319246145059966,
+    "macro avg": {
+      "precision": 0.9370052536013298,
+      "recall": 0.9319246145059965,
+      "f1-score": 0.9317261760109854,
+      "support": 17510.0
+    },
+    "weighted avg": {
+      "precision": 0.9370052536013298,
+      "recall": 0.9319246145059966,
+      "f1-score": 0.9317261760109854,
+      "support": 17510.0
+    }
+  }
+}

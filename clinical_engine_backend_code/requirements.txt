@@ -1,0 +1,45 @@
+# Core Python Libraries
+pandas==2.0.3
+numpy==1.24.4
+
+# Database and ORM
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+
+# FastAPI for API Layer
+fastapi==0.110.2
+uvicorn==0.29.0
+
+# Machine Learning
+scikit-learn==1.3.2
+joblib==1.3.2
+
+# Natural Language Processing
+nltk==3.8.1
+spacy==3.5.4
+scispacy==0.5.4
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.5.0/en_core_web_sm-3.5.0.tar.gz
+
+# Biomedical NLP Models
+en_ner_bc5cdr_md @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_ner_bc5cdr_md-0.5.4.tar.gz
+en_ner_bionlp13cg_md @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_ner_bionlp13cg_md-0.5.4.tar.gz
+
+# HTTP Requests for APIs
+requests==2.31.0
+
+# Data Validation
+pydantic==2.5.3
+
+# Logging and Debugging
+loguru==0.7.2
+
+# Jupyter Notebook
+notebook==7.0.6
+
+# Environment Variables 
+python-dotenv==1.0.1
+streamlit==1.32.2
+tqdm==4.66.4
+
+# Fuzzy Matching
+rapidfuzz==3.6.1
